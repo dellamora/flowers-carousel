@@ -1,3 +1,5 @@
+import { base } from '$app/paths';
+
 export type Flower = {
   id: number;
   src: string;
@@ -78,7 +80,7 @@ const flowerCount = 35;
 
 export const flowers: Flower[] = Array.from({ length: flowerCount }, (_, index) => ({
   id: index + 1,
-  src: `/pics/flower-${String(index + 1).padStart(2, '0')}.jpg`,
+  src: `${base}/pics/flower-${String(index + 1).padStart(2, '0')}.jpg`,
   title: songs[index % songs.length].title,
   date: lazyDateNotes[index % lazyDateNotes.length],
   mood: songs[index % songs.length].artist,

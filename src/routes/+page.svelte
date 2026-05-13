@@ -1,5 +1,6 @@
 <script lang="ts">
   import { Menu } from 'lucide-svelte';
+  import { base } from '$app/paths';
   import FloatingPetals from '$lib/components/FloatingPetals.svelte';
   import FlowerCarousel from '$lib/components/FlowerCarousel.svelte';
   import { flowers } from '$lib/data/flowers';
@@ -33,7 +34,7 @@
   <div class="grain absolute inset-0 opacity-70"></div>
 
   <header class="fixed left-0 right-0 top-0 z-50 flex items-center justify-between px-5 py-5 sm:px-8">
-    <a href="/" class="font-mono text-[0.72rem] uppercase tracking-[0.28em] text-paper/90">
+    <a href={base || '/'} class="font-mono text-[0.72rem] uppercase tracking-[0.28em] text-paper/90">
       my flowers ✽
     </a>
     <button class="grid h-10 w-10 place-items-center rounded-full border border-white/10 bg-white/[0.045] text-paper/85 backdrop-blur-xl" aria-label="Menu" on:click={() => console.log('[my-flowers] menu click')}>
