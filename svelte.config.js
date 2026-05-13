@@ -14,7 +14,7 @@ const config = {
       strict: true
     }),
     paths: {
-      base: dev ? '' : '/flowers'
+      base: dev ? '' : '/flowers-carousel'
     }
   }
 };
